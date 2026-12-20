@@ -1,0 +1,23 @@
+{
+  "runtimeMarginGB": 1.0,
+  "unifiedMemoryPracticalCapRatio": 0.7,
+  "quantBytesPerParam": {
+    "FP16": 2.0,
+    "Q8_0": 1.06,
+    "Q6_K": 0.82,
+    "Q5_K_M": 0.70,
+    "Q4_K_M": 0.59
+  },
+  "kvBytesPerElement": {
+    "FP16": 2,
+    "Q8": 1
+  },
+  "models": [
+    { "id": "7B", "paramsB": 7.0, "layers": 32, "kvHeads": 8, "headDim": 128, "engramOffloadReduction": 0 },
+    { "id": "8B", "paramsB": 8.0, "layers": 32, "kvHeads": 8, "headDim": 128, "engramOffloadReduction": 0 },
+    { "id": "14B", "paramsB": 14.8, "layers": 48, "kvHeads": 8, "headDim": 128, "engramOffloadReduction": 0 },
+    { "id": "32B", "paramsB": 32.8, "layers": 64, "kvHeads": 8, "headDim": 128, "engramOffloadReduction": 0 },
+    { "id": "70B", "paramsB": 70.6, "layers": 80, "kvHeads": 8, "headDim": 128, "engramOffloadReduction": 0 },
+    { "id": "Qwen4-35B-A3B", "paramsB": 56.8, "layers": 40, "kvHeads": 4, "headDim": 128, "engramOffloadReduction": 0.35 }
+  ]
+}
